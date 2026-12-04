@@ -31173,5 +31173,74 @@
     "source": "https://www.aidexam.com/annales/BTS%20Maintenance%20des%20v%C3%A9hicules%20[MV]/all/all/75/all",
     "licence": "autorisation de www.aidexam.com",
     "date": "2026-12-03T12:45:00.829Z"
+  },
+  "site:https://www.aidexam.com/file/8830/download?token=QlBWRUT-": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8828/download?token=wXaXm18O": {
+    "doublon": true
+  },
+  "zenodo:15639550": {
+    "id": "6f4qytlFhoWDxvkbagIZ",
+    "source": "https://doi.org/10.5281/zenodo.15639550",
+    "licence": "CC BY",
+    "date": "2026-12-04T18:27:42.063Z"
+  },
+  "zenodo:15639772": {
+    "id": "X72ul26j0oc2v9gfX1v8",
+    "source": "https://doi.org/10.5281/zenodo.15639772",
+    "licence": "CC BY",
+    "date": "2026-12-04T18:27:58.937Z"
+  },
+  "zenodo:15639417": {
+    "id": "0PdBM8QMJo6mux5SwgKa",
+    "source": "https://doi.org/10.5281/zenodo.15639417",
+    "licence": "CC BY",
+    "date": "2026-12-04T18:28:18.102Z"
+  },
+  "zenodo:5439632": {
+    "id": "4CiYvjTbCA1JaSDe8HV9",
+    "source": "https://doi.org/10.5281/zenodo.5439632",
+    "licence": "CC BY",
+    "date": "2026-12-04T18:29:37.085Z"
+  },
+  "zenodo:23321691": {
+    "id": "HLPfMd0Ndo0payyEdgB6",
+    "source": "https://doi.org/10.5281/zenodo.23321691",
+    "licence": "CC BY",
+    "date": "2026-12-04T18:30:16.990Z"
+  },
+  "site:https://www.aidexam.com/file/8823/download?token=KeAzNaR2": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8827/download?token=jAe-9tTE": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8826/download?token=x9TBm1r5": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8825/download?token=28sB7xxX": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8824/download?token=xrLmSmIP": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/6980/download?token=s-Av_M2K": {
+    "id": "HF42h5NvuFEmY5lvXJjL",
+    "source": "https://www.aidexam.com/annales/tag/Pont%20mixte/3519",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-04T19:35:24.082Z"
+  },
+  "site:https://www.aidexam.com/file/6979/download?token=iEELCdHB": {
+    "id": "rQDOIfukcmMQT4X56eD5",
+    "source": "https://www.aidexam.com/annales/tag/Pont%20mixte/3519",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-04T19:35:29.991Z"
+  },
+  "site:https://www.aidexam.com/file/7066/download?token=eWp0_ks3": {
+    "id": "OG9TqD4LT2XmiJsNMtLM",
+    "source": "https://www.aidexam.com/annales/tag/Pont%20mixte/3519",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-04T19:35:36.301Z"
   }
 }
