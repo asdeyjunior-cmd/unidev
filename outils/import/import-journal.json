@@ -32679,5 +32679,470 @@
   },
   "site:https://www.aidexam.com/file/9065/download?token=CrmIySrc": {
     "doublon": true
+  },
+  "site:https://www.fomesoutra.com/livres/livres-et-annales-pour-concours/30713-concours-infas-infas-2022-filiere-tbm-technicien-en-biologie-medicale-by-tehua/file": {
+    "id": "88wjMLIlHdUNOaB3Kfsw",
+    "source": "https://www.fomesoutra.com/livres/livres-et-annales-pour-concours/30713-concours-infas-infas-2022-filiere-tbm-technicien-en-biologie-medicale-by-tehua",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:21:22.977Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/superieur-1/sujet-infas-td-et-compo-etudiant/infas-sujets-auxiliaire-de-sante/30641-infas-sujets-certification-medecine-ide-l3-by-tehua/file": {
+    "id": "GDL0Z5kw1UPcnclsze92",
+    "source": "https://www.fomesoutra.com/sujets/superieur-1/sujet-infas-td-et-compo-etudiant/infas-sujets-auxiliaire-de-sante/30641-infas-sujets-certification-medecine-ide-l3-by-tehua",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:23:28.121Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/superieur-1/sujet-infas-td-et-compo-etudiant/infas-sujets-auxiliaire-de-sante/30652-infas-prepa-compo-pediatrie2-as1-infas-aboisso-by-tehua/file": {
+    "id": "5sPfJeNKqJQuU59jCzwL",
+    "source": "https://www.fomesoutra.com/sujets/superieur-1/sujet-infas-td-et-compo-etudiant/infas-sujets-auxiliaire-de-sante/30652-infas-prepa-compo-pediatrie2-as1-infas-aboisso-by-tehua",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:23:36.098Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/superieur-1/sujet-infas-td-et-compo-etudiant/infas-sujets-auxiliaire-de-sante/30653-infas-prepa-compo-pediatrie2-as1-infas-aboisso-correction-detaillee-by-tehua/file": {
+    "id": "1JlC7fmEOxgJp4shltDZ",
+    "source": "https://www.fomesoutra.com/sujets/superieur-1/sujet-infas-td-et-compo-etudiant/infas-sujets-auxiliaire-de-sante/30653-infas-prepa-compo-pediatrie2-as1-infas-aboisso-correction-detaillee-by-tehua",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:23:42.301Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/superieur-1/sujet-infas-td-et-compo-etudiant/infas-sujets-auxiliaire-de-sante/30654-infas-quiz-de-medecine-pour-auxiliaire-qcm-et-qcd-10-questions-by-tehua/file": {
+    "id": "sLHAGh7j636t8vL9Y0Td",
+    "source": "https://www.fomesoutra.com/sujets/superieur-1/sujet-infas-td-et-compo-etudiant/infas-sujets-auxiliaire-de-sante/30654-infas-quiz-de-medecine-pour-auxiliaire-qcm-et-qcd-10-questions-by-tehua",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:23:50.494Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/jd-pc/30689-livre-du-prof-collection-atome-pc-3ieme-jd-by-tehua/file": {
+    "id": "D65e0LjisVbM1rNvwrzz",
+    "source": "https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/jd-pc",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:36:09.066Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/chimie-tle-cde/24525-c11-reactions-acido-basiques-solutions-tampons/file": {
+    "id": "L4QtVtEZc0q9sS0ThTJB",
+    "source": "https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/chimie-tle-cde",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:36:42.252Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/chimie-tle-cde/24523-c9-acide-faible-base-faible/file": {
+    "id": "86mZWWNINXAauaStetxN",
+    "source": "https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/chimie-tle-cde",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:36:46.129Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/chimie-tle-cde/24521-c7-solutions-aqueuses-ioniques/file": {
+    "id": "HSYe0uZCM9bgWkkinwrI",
+    "source": "https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/chimie-tle-cde",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:36:49.811Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/chimie-tle-cde/24519-c5-fabrication-du-savon/file": {
+    "id": "DulexWJx5a19zfEUKodM",
+    "source": "https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/chimie-tle-cde",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:36:53.914Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/chimie-tle-cde/24518-c4-acides-carboxyliques-et-derives/file": {
+    "id": "a0YjY04wHm7GVeXGWuWW",
+    "source": "https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/chimie-tle-cde",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:36:56.310Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/chimie-tle-cde/24517-c3-les-amines/file": {
+    "id": "IKlWPJfS2SwsEMotATqm",
+    "source": "https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/chimie-tle-cde",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:36:59.183Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/chimie-tle-cde/24515-c1-les-alcools/file": {
+    "id": "kO0kbopDJ9Sy5yaq2Gdz",
+    "source": "https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/chimie-tle-cde",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:37:03.237Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/physique-tle-cde/24513-p18-reactions-nucleaires-spontanees/file": {
+    "id": "6gv3WrzFQUnWbCXRh9rh",
+    "source": "https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/physique-tle-cde",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:37:42.807Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/physique-tle-cde/24512-p17-modele-corspusculaire-de-la-lumiere/file": {
+    "id": "TLp0wJiUF8PGNzLDh7NK",
+    "source": "https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/physique-tle-cde",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:37:45.101Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/physique-tle-cde/24509-p14-resonance-dintensite-dun-circuit-rlc-serie/file": {
+    "id": "vJjzS1aiwAewO10gpLXQ",
+    "source": "https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/physique-tle-cde",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:37:49.176Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/physique-tle-cde/24508-p13-circuit-rlc-serie-en-regime-sinusoidal-force/file": {
+    "id": "DiOe7G9qc8egyNsMtoiT",
+    "source": "https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/physique-tle-cde",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:37:51.836Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/physique-tle-cde/24505-p10-auto-induction/file": {
+    "id": "HwkkS4KwSJjwAVuOec0n",
+    "source": "https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/physique-tle-cde",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:37:54.121Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/physique-tle-cde/24502-p8-loi-de-laplace-tle-c-d-et-e/file": {
+    "id": "eQiYxzITzVeCFtp2xvBp",
+    "source": "https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/physique-tle-cde",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:37:59.921Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/physique-tle-cde/24499-p5-oscillations-mecaniques-libres/file": {
+    "id": "ubq9GVQQmrSRbL7lQYb9",
+    "source": "https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/physique-tle-cde",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:38:05.504Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/physique-tle-cde/24498-p4-mouvement-dans-g-et-e-uniforme/file": {
+    "id": "0mMAMjWrlxnG2FdEEyqH",
+    "source": "https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-tle-cde-supernova/physique-tle-cde",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:38:08.069Z"
+  },
+  "site:https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-1iere-cde-supernova/physique-1iere-cde/24486-corriges-lecon-5-energie-mecanique/file": {
+    "id": "zZPnv7z9U66vB0Ocjzio",
+    "source": "https://www.fomesoutra.com/sujets/espace-prof/prof-de-physique-chimie/guides-et-corriges-de-documents-pc/supernova-pc/corrige-des-livres-supernova-6eme-a-la-tle-cde/corrige-1iere-cde-supernova/physique-1iere-cde",
+    "licence": "autorisation de www.fomesoutra.com",
+    "date": "2026-12-13T01:39:22.333Z"
+  },
+  "site:https://www.aidexam.com/file/3662/download?token=m4JgS7do": {
+    "id": "Kyn7Yd6vmdY2uJVHbrDd",
+    "source": "https://www.aidexam.com/annales/tag/G%C3%A9nie%20chimique/2846",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:10:25.961Z"
+  },
+  "site:https://www.aidexam.com/file/10619/download?token=95vnjnCH": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/10283/download?token=t-upA9Oz": {
+    "id": "9b5TmZ4whzVCSkuh6cVS",
+    "source": "https://www.aidexam.com/annales/tag/Analyse%20technique/5110",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:19:27.771Z"
+  },
+  "site:https://www.aidexam.com/file/10787/download?token=IYW_qba0": {
+    "id": "UlmGDmZwo387gyXRWsxf",
+    "source": "https://www.aidexam.com/annales/tag/Am%C3%A9lioration/3768",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:19:41.081Z"
+  },
+  "site:https://www.aidexam.com/file/10441/download?token=1bFeiaG5": {
+    "id": "tX30viokgDBcu9CdHly9",
+    "source": "https://www.aidexam.com/annales/bts-industries-ceramiques-ic/all/all/229/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:19:51.798Z"
+  },
+  "site:https://www.aidexam.com/file/10439/download?token=oJk-4frp": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/10437/download?token=-83j3-oJ": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8679/download?token=gcernnGz": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8677/download?token=GFESplcq": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8676/download?token=uRHg_2KJ": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8674/download?token=EQ2iGwqL": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8672/download?token=tUf1WmKG": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8670/download?token=BYrJV4Qg": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8668/download?token=6rBWPNYT": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8686/download?token=rExA1gNG": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8684/download?token=XE6LNW0N": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8682/download?token=PojBpjVh": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8680/download?token=Gm7pUhFv": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/10451/download?token=AkvJ9WnQ": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/10431/download?token=mL_EZj7b": {
+    "id": "vJctNNWe54KQ8Y6mXkas",
+    "source": "https://www.aidexam.com/annales/bts-industries-ceramiques-ic/all/all/229/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:20:15.892Z"
+  },
+  "site:https://www.aidexam.com/file/10430/download?token=jGYhnoWH": {
+    "id": "tZU3qneEVkDT0a229Lit",
+    "source": "https://www.aidexam.com/annales/bts-industries-ceramiques-ic/all/all/229/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:20:19.224Z"
+  },
+  "site:https://www.aidexam.com/file/10435/download?token=PeoouuS9": {
+    "id": "g2xi5EA9dIYMqSZUqjbv",
+    "source": "https://www.aidexam.com/annales/bts-industries-ceramiques-ic/all/all/229/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:20:22.958Z"
+  },
+  "site:https://www.aidexam.com/file/10434/download?token=E6alOnXJ": {
+    "id": "0ZZeXZ5uSCU8OtZ0SOyc",
+    "source": "https://www.aidexam.com/annales/bts-industries-ceramiques-ic/all/all/229/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:20:26.436Z"
+  },
+  "site:https://www.aidexam.com/file/10433/download?token=pFxYGmvA": {
+    "id": "DARN9OYM329hl7JDgWr9",
+    "source": "https://www.aidexam.com/annales/bts-industries-ceramiques-ic/all/all/229/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:20:30.378Z"
+  },
+  "site:https://www.aidexam.com/file/8667/download?token=cIb6MBog": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8666/download?token=v9bbvZh3": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8665/download?token=wSeCRgkx": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8664/download?token=eZGJfi5E": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8663/download?token=OzmPzqdK": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8662/download?token=gNivb092": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8661/download?token=M_EM5weP": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8660/download?token=oh328dFQ": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8659/download?token=2SHG_O4F": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/8658/download?token=cA2eSX-P": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/11316/download?token=e_izWqHQ": {
+    "id": "lcR5JIuesmfKsBQLFj0n",
+    "source": "https://www.aidexam.com/annales/bts-bioanalyses-controles-bioac/all/all/23/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:20:54.865Z"
+  },
+  "site:https://www.aidexam.com/file/10751/download?token=X4d5gOOs": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/10749/download?token=GfHNvtcT": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/10747/download?token=LfM0T6wy": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/3335/download?token=GJY-H9dt": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/3333/download?token=9AQyzqCf": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/3332/download?token=pAf1leJj": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/3330/download?token=woSJy0nz": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/3328/download?token=WMrhdWVN": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/3326/download?token=Xl6XC0iT": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/3324/download?token=n1BDudvQ": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/11314/download?token=L7xOnyMP": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/3342/download?token=ic9k0wRG": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/3340/download?token=vj5jxvx7": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/3338/download?token=_RyNCXQ_": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/3336/download?token=L6p3dv7p": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/11337/download?token=r0ZhnhDQ": {
+    "id": "ay2ta6bZwEp3oJ01WECU",
+    "source": "https://www.aidexam.com/annales/bts-bioanalyses-controles-bioac/all/all/23/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:21:20.453Z"
+  },
+  "site:https://www.aidexam.com/file/10758/download?token=z4MHGQ1E": {
+    "id": "iuGfqldkDALqdBB59pUG",
+    "source": "https://www.aidexam.com/annales/bts-bioanalyses-controles-bioac/all/all/23/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:21:24.380Z"
+  },
+  "site:https://www.aidexam.com/file/3371/download?token=xWzLt2rL": {
+    "id": "owTdZQrPvFA7jG9xteoF",
+    "source": "https://www.aidexam.com/annales/bts-bioanalyses-controles-bioac/all/all/23/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:21:28.227Z"
+  },
+  "site:https://www.aidexam.com/file/3368/download?token=PZsHoprT": {
+    "id": "09V85N5Va3xjT11DLdQr",
+    "source": "https://www.aidexam.com/annales/bts-bioanalyses-controles-bioac/all/all/23/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:21:30.558Z"
+  },
+  "site:https://www.aidexam.com/file/3367/download?token=pWlq53UH": {
+    "id": "tNgaDhrRpreab8tstZpT",
+    "source": "https://www.aidexam.com/annales/bts-bioanalyses-controles-bioac/all/all/23/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:21:34.243Z"
+  },
+  "site:https://www.aidexam.com/file/3366/download?token=lZhIYIre": {
+    "id": "GOIj2paROgMNlq5bFGvR",
+    "source": "https://www.aidexam.com/annales/bts-bioanalyses-controles-bioac/all/all/23/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:21:36.484Z"
+  },
+  "site:https://www.aidexam.com/file/3365/download?token=J2pRvo_O": {
+    "id": "yCizhhiF9ILvBUnsBXKQ",
+    "source": "https://www.aidexam.com/annales/bts-bioanalyses-controles-bioac/all/all/23/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:21:39.520Z"
+  },
+  "site:https://www.aidexam.com/file/3363/download?token=ZYocTkD5": {
+    "id": "8XAJc0YKuToHPHW4zH3f",
+    "source": "https://www.aidexam.com/annales/bts-bioanalyses-controles-bioac/all/all/23/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:21:42.938Z"
+  },
+  "site:https://www.aidexam.com/file/3362/download?token=djnOWLY2": {
+    "id": "GbkrErH9kgFcVM8ou2z9",
+    "source": "https://www.aidexam.com/annales/bts-bioanalyses-controles-bioac/all/all/23/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:21:47.102Z"
+  },
+  "site:https://www.aidexam.com/file/3361/download?token=y5WmZw2n": {
+    "id": "kdeVCD6t2vxPtVL7JGr3",
+    "source": "https://www.aidexam.com/annales/bts-bioanalyses-controles-bioac/all/all/23/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:21:51.338Z"
+  },
+  "site:https://www.aidexam.com/file/10752/download?token=Ia0qcHKY": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/10756/download?token=PBmTd10T": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/3357/download?token=7ew44MSs": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/3354/download?token=_LOtKRKT": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/3353/download?token=3WzmiKlS": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/11335/download?token=jnlXRhfG": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/11334/download?token=f71G-i2Q": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/11333/download?token=mXznq_kQ": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/11331/download?token=W9RCvwhS": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/11329/download?token=A1E2LILy": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/3348/download?token=95p1ZkC2": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/11327/download?token=C9XoV8Qy": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/11325/download?token=_tkCVBtK": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/11323/download?token=pdnxdIHW": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/11321/download?token=onDKZF7j": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/11319/download?token=MBVpDf5o": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/11318/download?token=U8yVPzct": {
+    "doublon": true
+  },
+  "site:https://www.aidexam.com/file/10757/download?token=p3HAwUdk": {
+    "id": "598NrcrZ3XwKwQqnp9Lx",
+    "source": "https://www.aidexam.com/annales/bts-bioanalyses-controles-bioac/all/all/23/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:22:19.090Z"
+  },
+  "site:https://www.aidexam.com/file/3358/download?token=1g6f1GP3": {
+    "id": "KEgzuIQQRuPVCwZq10wh",
+    "source": "https://www.aidexam.com/annales/bts-bioanalyses-controles-bioac/all/all/23/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:22:23.474Z"
+  },
+  "site:https://www.aidexam.com/file/3318/download?token=WSTlvt-I": {
+    "id": "d6qsGDUnkjHj2Jkn7HNx",
+    "source": "https://www.aidexam.com/annales/bts-bioanalyses-controles-bioac/all/all/23/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:22:26.831Z"
+  },
+  "site:https://www.aidexam.com/file/3317/download?token=ws9i9DIH": {
+    "id": "btetylHjt1wPsh1889tG",
+    "source": "https://www.aidexam.com/annales/bts-bioanalyses-controles-bioac/all/all/23/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:22:30.228Z"
+  },
+  "site:https://www.aidexam.com/file/3316/download?token=Jz9A6Z2l": {
+    "id": "upR55yydQS7UYkUrwyRP",
+    "source": "https://www.aidexam.com/annales/bts-bioanalyses-controles-bioac/all/all/23/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:22:34.033Z"
+  },
+  "site:https://www.aidexam.com/file/3315/download?token=KBBTl9_S": {
+    "id": "bRSDEp8g0rsgbLwrwndF",
+    "source": "https://www.aidexam.com/annales/bts-bioanalyses-controles-bioac/all/all/23/all",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:22:38.855Z"
+  },
+  "site:https://www.aidexam.com/file/4758/download?token=fhIByyaZ": {
+    "id": "m9yFp906XBpb91Nw8uhi",
+    "source": "https://www.aidexam.com/annales/tag/Travaux%20publics/1530",
+    "licence": "autorisation de www.aidexam.com",
+    "date": "2026-12-13T02:27:07.131Z"
   }
 }
